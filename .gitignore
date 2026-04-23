@@ -5,3 +5,4 @@ test-results
 .env.local
 .env.*
 !.env.example
+.compound-engineering/*.local.yaml
