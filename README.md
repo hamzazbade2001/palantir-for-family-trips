@@ -4,7 +4,7 @@
 
 Instead of a normal trip planner, this repo treats a long weekend like an operation: convoy routes, arrival windows, mission launches, meal logistics, family checklists, and a giant map that makes everything feel more serious than it needs to be.
 
-![Family Trip Command Center dashboard overview](docs/dashboard-overview.png)
+Family Trip Command Center dashboard overview
 
 ## What It Does
 
@@ -17,15 +17,15 @@ Instead of a normal trip planner, this repo treats a long weekend like an operat
 
 ### Mission launch overlay
 
-![Mission launch overlay](docs/mission-launch.png)
+Mission launch overlay
 
 ### Activity planning surface
 
-![Activity planning screen](docs/activity-board.png)
+Activity planning screen
 
 ### Meal logistics surface
 
-![Meal planning screen](docs/meals-planner.png)
+Meal planning screen
 
 ## Why This Exists
 
